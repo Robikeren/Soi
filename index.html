@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caffe Soi - Cozy Cafe Experience</title>
+
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+    <!-- ==================== NAVBAR (DENGAN LOGO) ==================== -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#home" class="logo-link">
+                    <img src="logo.png" alt="Caffe Soi Logo" class="logo-img">
+                    <span class="logo-text">Caffe Soi</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== HERO (HOME) ==================== -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Caffe Soi</h1>
+            <p>Your cozy spot for premium coffee, delicious bites, and unforgettable moments.</p>
+            <a href="#reservation" class="cta-button">Book a Table Now</a>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Us</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Bacanya 'so-i', ya! Bukan 'sol'~
+Didirikan oleh satu keluarga kecil di Jember yang memiliki kecintaan terhadap minuman utamanya kopi. Tahun 2025, kami membuat SoI Cafe dengan satu misi: menyentuh hati lewat racikan kopi dengan biji pilihan dan beberapa menu lainnya yang tentunya ga cuma enak dipandang tapi juga enak di lidah.
+</p>
+                    <p>Buat warga Jember maupun yang lagi mampir:
+"Datang, pesan, jatuh cinta. Gampang, kan?"
+</p>
+                    <p>#SoiCafeJember - From our family into your cup<p>
+                </div>
+                <div class="about-image">
+                    <img src="interior.jpg" alt="Caffe Soi Interior">
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item"><h3>500+</h3><p>Happy Customers Daily</p></div>
+                <div class="stat-item"><h3>20+</h3><p>Unique Coffee Blends</p></div>
+                <div class="stat-item"><h3>5 Years</h3><p>Of Excellence</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="brew.jpg" alt="Coffee Brewing">
+                    <h3>Expert Coffee Brewing</h3>
+                    <p>From lattes to cold brews, our baristas master every technique.</p>
+                </div>
+                <div class="service-card">
+                    <img src="event.jpg" alt="Event Hosting">
+                    <h3>Event Hosting</h3>
+                    <p>Host your meetings, parties, or workshops in our versatile space.</p>
+                </div>
+                <div class="service-card">
+                    <img src="mam.jpg" alt="Catering">
+                    <h3>Catering Services</h3>
+                    <p>Delicious food and drinks delivered to your doorstep.</p>
+                </div>
+                <div class="service-card">
+                    <img src="ngops.jpg" alt="Free WiFi">
+                    <h3>Free WiFi & Workspace</h3>
+                    <p>Work remotely in a comfortable environment with high‑speed internet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MENU ==================== -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2>Our Menu</h2>
+
+            <!-- TAB BUTTONS -->
+            <div class="menu-tabs">
+                <button class="tab-button active" data-tab="espresso">Espresso</button>
+                <button class="tab-button" data-tab="manual-brew">Manual Brew</button>
+                <button class="tab-button" data-tab="tea">Tea</button>
+                <button class="tab-button" data-tab="mocktail">Mocktail</button>
+                <button class="tab-button" data-tab="snack">Snack</button>
+                <button class="tab-button" data-tab="food">Food</button>
+                <button class="tab-button" data-tab="others">Others</button>
+            </div>
+
+            <!-- MENU CONTENT -->
+            <div class="menu-content">
+
+                <!-- ESPRESSO -->
+                <div id="espresso" class="menu-category active">
+                    <div class="menu-item">
+                        <img src="americano.jpg" alt="Americano">
+                        <div class="item-details"><h3>Americano</h3><p>Espresso + hot water.</p><span class="price"> IDR 17k/19k </span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="dirty.jpg" alt="Dirty Latte">
+                        <div class="item-details"><h3>Dirty Latte</h3><p>Espresso + milk + sweetness.</p><span class="price">IDR 21k/24k</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="capucino.jpg" alt="Cappuccino">
+                        <div class="item-details"><h3>Cappuccino</h3><p>Espresso + steamed milk foam.</p><span class="price">IDR 21k</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="flat.jpg" alt="Flat White">
+                        <div class="item-details"><h3>Flat White</h3><p>Espresso + microfoam.</p><span class="price">IDR 21k</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="mocha.jpg" alt="Mocha">
+                        <div class="item-details"><h3>Mocha</h3><p>Espresso + chocolate + milk.</p><span class="price">IDR 22k/23k</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="espresso.jpg" alt="Espresso">
+                        <div class="item-details"><h3>Espresso</h3><p>Rich single shot.</p><span class="price">IDR 10k-14k</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="afogato.jpg" alt="Affogato">
+                        <div class="item-details"><h3>Affogato</h3><p>Espresso + ice cream.</p><span class="price">Rp 40.000</span></div>
+                    </div>
+                </div>
+
+                <!-- MANUAL BREW -->
+                <div id="manual-brew" class="menu-category">
+                    <div class="menu-item">
+                        <img src="v60.jpg" alt="V60">
+                        <div class="item-details"><h3>V60</h3><p>Light & clean.</p><span class="price">IDR gatau harganya wkwk</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="viet.jpg" alt="viet">
+                        <div class="item-details"><h3>Vietnam Drip</h3><p>Vietnam Drip Coffe.</p><span class="price">IDR 20k</span></div>
+                    </div>
+                </div>
+
+                <!-- TEA -->
+                <div id="tea" class="menu-category">
+                    <div class="menu-item">
+                        <img src="teh-seduh.jpg" alt="Teh Seduh">
+                        <div class="item-details">
+                            <h3>Teh Seduh</h3>
+                            <p>Rosella, Chamomile, Green Tea, Jasmine Buds, Moringa, Pappermint, Butterfly Pea, Lavender, White Tea, Black Tea.</p>
+                            <span class="price">Rp 20.000</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="teh-racik.jpg" alt="Teh Ratjikan SoI">
+                        <div class="item-details">
+                            <h3>Teh Ratjikan SoI</h3>
+                            <p>Gelas / Teko – Racikan spesial.</p>
+                            <span class="price">Rp 25.000 / Rp 45.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MOCKTAIL -->
+                <div id="mocktail" class="menu-category">
+                    <div class="menu-item">
+                        <img src="shirley-temple.jpg" alt="Shirley Temple">
+                        <div class="item-details"><h3>Shirley Temple</h3><p>Ginger ale + grenadine + lemon.</p><span class="price">Rp 35.000</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="virgin-mojito.jpg" alt="Virgin Mojito">
+                        <div class="item-details"><h3>Virgin Mojito</h3><p>Mint + lime + soda.</p><span class="price">Rp 35.000</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="espresso-mocktail.jpg" alt="Espresso Mocktini">
+                        <div class="item-details"><h3>Espresso Mocktini</h3><p>Non-alcoholic espresso twist.</p><span class="price">Rp 40.000</span></div>
+                    </div>
+                </div>
+
+                <!-- SNACK -->
+                <div id="snack" class="menu-category">
+                    <div class="menu-item">
+                        <img src="sosis.jpg" alt="Sosis">
+                        <div class="item-details"><h3>Sosis</h3><p>Grilled with sauce.</p><span class="price">Rp 25.000</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="dimsum.jpg" alt="Dimsum">
+                        <div class="item-details"><h3>Dimsum</h3><p>Steamed savory dumplings.</p><span class="price">Rp 30.000</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="french-fries.jpg" alt="French Fries">
+                        <div class="item-details"><h3>French Fries</h3><p>Crispy & seasoned.</p><span class="price">Rp 20.000</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="mix-platter.jpg" alt="Mix Platter">
+                        <div class="item-details"><h3>Mix Platter</h3><p>Assorted snacks.</p><span class="price">Rp 45.000</span></div>
+                    </div>
+                </div>
+
+                <!-- FOOD -->
+                <div id="food" class="menu-category">
+                    <div class="menu-item">
+                        <img src="ayam-geprek.jpg" alt="Ayam Geprek">
+                        <div class="item-details"><h3>Ayam Geprek</h3><p>Spicy smashed chicken.</p><span class="price">Rp 50.000</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="ayam-lada-hitam.jpg" alt="Ayam Lada Hitam">
+                        <div class="item-details"><h3>Ayam Lada Hitam</h3><p>Black pepper stir-fry.</p><span class="price">Rp 55.000</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="ayam-karage.jpg" alt="Ayam Karage">
+                        <div class="item-details"><h3>Ayam Karage</h3><p>Japanese fried chicken.</p><span class="price">Rp 52.000</span></div>
+                    </div>
+                </div>
+
+                <!-- OTHERS -->
+                <div id="others" class="menu-category">
+                    <div class="menu-item">
+                        <img src="matcha.jpg" alt="Matcha">
+                        <div class="item-details"><h3>Matcha</h3><p>Green tea matcha.</p><span class="price">Rp 35.000</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="taro.jpg" alt="Taro">
+                        <div class="item-details"><h3>Taro</h3><p>Creamy taro milk.</p><span class="price">Rp 30.000</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="nutri-boost.jpg" alt="Nutri Boost">
+                        <div class="item-details"><h3>Nutri Boost</h3><p>Healthy nutrient drink.</p><span class="price">Rp 40.000</span></div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="mineral-water.jpg" alt="Air Mineral">
+                        <div class="item-details"><h3>Air Mineral</h3><p>Bottled water.</p><span class="price">Rp 10.000</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== REVIEWS ==================== -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="reviews-carousel">
+                <div class="review-item"><p>"Best coffee in town! The atmosphere is perfect for relaxing."</p><span class="reviewer">- John Doe</span></div>
+                <div class="review-item"><p>"Amazing service and delicious food. Highly recommend!"</p><span class="reviewer">- Jane Smith</span></div>
+                <div class="review-item"><p>"Cozy spot with great WiFi. Ideal for working."</p><span class="reviewer">- Alex Johnson</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p><strong>Address:</strong> 123 Cafe Street, City, Country</p>
+                    <p><strong>Phone:</strong> +123-456-7890</p>
+                    <p><strong>Email:</strong> info@caffesoi.com</p>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RESERVATION ==================== -->
+    <section id="reservation" class="reservation-section">
+        <div class="container">
+            <h2>Make a Reservation</h2>
+            <form class="reservation-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="date" required>
+                <input type="time" required>
+                <input type="number" placeholder="Number of Guests" min="1" required>
+                <textarea placeholder="Special Requests"></textarea>
+                <button type="submit">Book Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Caffe Soi. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
